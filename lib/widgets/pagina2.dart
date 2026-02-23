@@ -56,7 +56,7 @@ class Pagina2 extends StatelessWidget {
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(25),
                   child: Image.network(
-                    "https://picsum.photos/300/200",
+                    "https://raw.githubusercontent.com/rximena1299/imagenes-para-flutter-6-i-11-02-2026/refs/heads/main/untitled.jpg",
                     height: 200,
                     fit: BoxFit.cover,
                   ),
