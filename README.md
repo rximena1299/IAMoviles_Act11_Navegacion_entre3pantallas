@@ -1,19 +1,8 @@
-# myapp
+# IAMoviles Act  11 Navegación entre 3 pantallas
+<img width="378" height="637" alt="image" src="https://github.com/user-attachments/assets/27728572-64e4-4c44-998d-143626615108" />
+<img width="382" height="636" alt="image" src="https://github.com/user-attachments/assets/fe857793-f246-4fff-a520-e0caf4f4e318" />
+<img width="392" height="639" alt="image" src="https://github.com/user-attachments/assets/74bfa349-049b-4762-a62f-0615453a3c17" />
 
-A new Flutter project.
-
-## Getting Started
-## Mi prompt navegacón 3 pantallas 
-
-Lenguaje Dart flutter, nivel principiante, ejemplo de navegación entre 3 paginas utilizando rutas nombradas, desde main llamara a pagina 1. En la página 1 mostrar en el appbar el titulo "inicio" color blanco con fondo azul y en body, en una columna mostrar el texto (Pagina inicial) mas un botón para ir a la pagina 2, en la pagina 2 mostrar en appbar "Segunda Pagina"color negro con fondo verde y en body mostrar una imagen desde la red mas un botón para ir a la tercera pagina, en la tercera pagina mostrar titulo "tercera pagina" color rosa y fondo azul marino y en body mostrar un container de 200x200 azul claro. Debe ser atractivo, fácil navegación y mostrar todo el código en un solo archivo.
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="768" height="504" alt="image" src="https://github.com/user-attachments/assets/7acc40de-e087-4f78-a66e-8c10115c192e" />
+<img width="777" height="504" alt="image" src="https://github.com/user-attachments/assets/6666a71d-4ad9-4efb-99c1-b90aea498f1b" />
+<img width="771" height="505" alt="image" src="https://github.com/user-attachments/assets/6b5fc377-1946-445f-a41b-f531bc76d5f9" />
